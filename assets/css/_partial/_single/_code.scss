@@ -5,7 +5,8 @@ code {
   @include overflow-wrap(break-word);
   @include line-break(anywhere);
   font-size: var(--code-font-size);
-  font-family: var(--code-font-family);
+  font-family: Consolas;
+  font-weight: normal;
   color: $code-color;
 
   [theme=dark] & {
